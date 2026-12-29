@@ -19,7 +19,8 @@ AI and applied software · Supply chain and logistics · Operations and optimisa
 <img src="https://skillicons.dev/icons?i=html,css,nodejs&theme=dark" alt="HTML, CSS and Node.js" height="48"></p>
 
 <p><strong>Data and tools</strong><br>
-<img src="https://skillicons.dev/icons?i=mysql,git,github,arduino&theme=dark" alt="SQL, Git, GitHub and Arduino" height="48"></p>
+<img src="https://skillicons.dev/icons?i=mysql,git,github,arduino&theme=dark" alt="SQL, Git, GitHub and Arduino" height="48"></p><p><strong>Engineering design and simulation</strong><br>
+<img src="https://img.shields.io/badge/AutoCAD-Design-30363d?style=flat-square&amp;logo=autodesk&amp;logoColor=white" alt="AutoCAD"> <img src="https://img.shields.io/badge/Solid_Edge-2022-30363d?style=flat-square&amp;logo=siemens&amp;logoColor=white" alt="Solid Edge 2022"> <img src="https://img.shields.io/badge/SOLIDWORKS-2025-30363d?style=flat-square&amp;logoColor=white" alt="SOLIDWORKS 2025"> <img src="https://img.shields.io/badge/Autodesk_Fusion-CAD-30363d?style=flat-square&amp;logo=autodesk&amp;logoColor=white" alt="Autodesk Fusion"> <img src="https://img.shields.io/badge/Autodesk_FlexSim-2027-30363d?style=flat-square&amp;logo=autodesk&amp;logoColor=white" alt="Autodesk FlexSim 2027"></p>
 
 ### Selected work
 
