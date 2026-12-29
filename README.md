@@ -21,15 +21,6 @@ AI and applied software · Supply chain and logistics · Operations and optimisa
 <p><strong>Data and tools</strong><br>
 <img src="https://skillicons.dev/icons?i=mysql,git,github,arduino&theme=dark" alt="SQL, Git, GitHub and Arduino" height="48"></p>
 
-<p><strong>Engineering design and simulation</strong><br>
-<img src="assets/technology/engineering-tools.svg" alt="AutoCAD, Solid Edge, SOLIDWORKS, Autodesk Fusion, FlexSim and ANSYS" width="448"></p>
-
-<p><strong>AI tools</strong><br>
-<img src="assets/technology/ai-tools.svg" alt="ChatGPT, Codex, Claude, Gemini, DeepSeek and NotebookLM" width="448"></p>
-
-<p><strong>Deployment</strong><br>
-<img src="assets/technology/deployment-tools.svg" alt="Cloudflare and Render" width="144"></p>
-
 ### Selected work
 
 <table>
