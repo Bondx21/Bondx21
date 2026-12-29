@@ -1,16 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
-  <title id="title">Sudhanva Srisha</title>
-  <desc id="desc">Industrial Engineering, Software, AI and Embedded Systems</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+  <title id="title">Sudhanva Srisha — Industrial Engineering and Management</title>
+  <desc id="desc">A calm blue-slate and muted purple banner with a connected systems flow diagram.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".35"><stop stop-color="#20384a"/><stop offset=".52" stop-color="#2d3d53"/><stop offset="1" stop-color="#42445f"/></linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7ca2b0" stop-opacity=".65"/><stop offset="1" stop-color="#a89cba" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="bg" x1="82" y1="38" x2="1510" y2="411" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b3040"/>
+      <stop offset=".48" stop-color="#28394d"/>
+      <stop offset="1" stop-color="#414159"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1600" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#86b8bc" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#b4a8ce" stop-opacity=".56"/>
+    </linearGradient>
+    <linearGradient id="line" x1="1010" y1="110" x2="1490" y2="335" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8cc8ba"/>
+      <stop offset=".52" stop-color="#9daed2"/>
+      <stop offset="1" stop-color="#c0a9ce"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#d9e4ee" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="930" y="70" width="610" height="310" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
   </defs>
-  <rect width="1600" height="420" rx="22" fill="url(#bg)"/>
-  <rect x="0.75" y="0.75" width="1598.5" height="418.5" rx="21" fill="none" stroke="url(#edge)" stroke-opacity=".42"/>
-  <text x="90" y="156" fill="#f1f4f8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-2">Sudhanva Srisha</text>
-  <text x="94" y="211" fill="#d0d8e2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="400">Industrial Engineering · Software · AI · Embedded Systems</text>
-  <text x="94" y="292" fill="#c4cfdb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23">RV College of Engineering</text>
-  <text x="94" y="329" fill="#aebdca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Pre-final year · Bengaluru</text>
-  <circle cx="1284" cy="62" r="5.5" fill="#91b5b4"/>
-  <text x="1302" y="68" fill="#cbd4df" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">building &amp; learning</text>
+  <rect width="1600" height="440" rx="22" fill="url(#bg)"/>
+  <rect width="1600" height="440" rx="22" fill="url(#grid)"/>
+  <rect x=".75" y=".75" width="1598.5" height="438.5" rx="21.25" fill="none" stroke="url(#edge)" stroke-opacity=".52" stroke-width="1.5"/>
+
+  <rect x="82" y="62" width="414" height="34" rx="17" fill="#101a25" fill-opacity=".44" stroke="#c1d0de" stroke-opacity=".14"/>
+  <circle cx="101" cy="79" r="4" fill="#8cc8ba"/>
+  <text x="116" y="84" fill="#b9c7d5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="1.6">INDUSTRIAL ENGINEERING &amp; MANAGEMENT · RVCE</text>
+
+  <text x="82" y="187" fill="#f1f4f7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="70" font-weight="650" letter-spacing="-2.8">Sudhanva Srisha</text>
+  <text x="86" y="236" fill="#d6dde7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="450">Connecting process, people, and technology</text>
+  <text x="86" y="302" fill="#d1d9e3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Operations  ·  Supply chains  ·  Engineering systems</text>
+  <text x="86" y="336" fill="#aebdca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">Pre-final year student at RV College of Engineering, Bengaluru</text>
+
+  <path d="M1000 202C1063 202 1066 135 1134 135S1203 267 1270 267 1342 135 1413 135 1471 202 1520 202" fill="none" stroke="url(#line)" stroke-opacity=".24" stroke-width="12" filter="url(#softGlow)"/>
+  <path d="M1000 202C1063 202 1066 135 1134 135S1203 267 1270 267 1342 135 1413 135 1471 202 1520 202" fill="none" stroke="url(#line)" stroke-opacity=".8" stroke-width="2.5" stroke-dasharray="6 8"/>
+  <path d="M1134 135C1176 135 1227 202 1270 202" fill="none" stroke="url(#line)" stroke-opacity=".55" stroke-width="1.5"/>
+  <circle cx="1000" cy="202" r="8" fill="#8cc8ba"/>
+  <circle cx="1134" cy="135" r="8" fill="#a4b9d1"/>
+  <circle cx="1270" cy="267" r="8" fill="#c0a9ce"/>
+  <circle cx="1413" cy="135" r="8" fill="#a4b9d1"/>
+  <circle cx="1520" cy="202" r="8" fill="#e0c299"/>
+  <circle cx="1000" cy="202" r="17" fill="none" stroke="#8cc8ba" stroke-opacity=".28"/>
+  <circle cx="1270" cy="267" r="17" fill="none" stroke="#c0a9ce" stroke-opacity=".3"/>
+  <text x="1000" y="238" fill="#c8d2dc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.2" text-anchor="middle">PEOPLE</text>
+  <text x="1134" y="111" fill="#c8d2dc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.2" text-anchor="middle">PROCESS</text>
+  <text x="1270" y="304" fill="#c8d2dc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.2" text-anchor="middle">SYSTEMS</text>
+  <text x="1413" y="111" fill="#c8d2dc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.2" text-anchor="middle">FEEDBACK</text>
+  <text x="1520" y="238" fill="#c8d2dc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.2" text-anchor="middle">VALUE</text>
+
+  <text x="1518" y="390" fill="#c0c9d6" fill-opacity=".7" font-family="'DM Mono',Consolas,monospace" font-size="12" text-anchor="end" letter-spacing="1.3">A SYSTEMS VIEW · BUILT THROUGH LEARNING</text>
 </svg>

@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Sudhanva Srisha | Industrial Engineering, Software, AI and Embedded Systems" width="100%">
+<img src="assets/banner.svg" alt="Sudhanva Srisha | Industrial Engineering & Management, Operations and Connected Systems" width="100%">
 
 <p align="center"><a href="https://linkedin.com/in/sudhanvasrisha21">LinkedIn</a> &nbsp;·&nbsp; <a href="https://Bondx21.github.io">Portfolio</a> &nbsp;·&nbsp; <a href="https://youtube.com/@BondYJ21">YouTube</a></p>
 
