@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Sudhanva Srisha</title>
+  <desc id="desc">Industrial Engineering, Software, AI and Embedded Systems</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d1c"/><stop offset=".52" stop-color="#123c91"/><stop offset="1" stop-color="#381078"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#1688ff" stop-opacity=".6"/><stop offset="1" stop-color="#1688ff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#b5c9ff" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1600" height="420" rx="22" fill="url(#bg)"/>
+  <ellipse cx="920" cy="70" rx="650" ry="420" fill="url(#glow)"/>
+  <rect width="1600" height="420" rx="22" fill="url(#grid)"/>
+  <rect x="64" y="65" width="4" height="285" rx="2" fill="#9b8cff"/>
+  <text x="100" y="217" fill="#f5f7ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="82" font-weight="700" letter-spacing="-2">Sudhanva Srisha</text>
+  <text x="104" y="276" fill="#d4d3ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29" font-weight="500" letter-spacing=".4">Industrial Engineering  |  Software  |  AI  |  Embedded Systems</text>
+  <circle cx="1304" cy="78" r="7" fill="#55dfaa"/>
+  <text x="1324" y="85" fill="#d9e2ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2.2">BUILDING WITH PURPOSE</text>
+</svg>
