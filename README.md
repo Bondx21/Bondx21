@@ -11,37 +11,14 @@
 
 **Engineering design and simulation**
 
-<table>
-<tr>
-<td align="center"><img src="assets/tool-icons/autocad-tile.svg" alt="AutoCAD logo" width="48"><br><sub>AutoCAD</sub></td>
-<td align="center"><img src="assets/tool-icons/siemens-tile.svg" alt="Siemens logo" width="48"><br><sub>Solid Edge</sub></td>
-<td align="center"><img src="assets/tool-icons/dassaultsystemes-tile.svg" alt="Dassault Systèmes logo" width="48"><br><sub>SOLIDWORKS</sub></td>
-<td align="center"><img src="assets/tool-icons/fusion-tile.svg" alt="Fusion logo" width="48"><br><sub>Autodesk Fusion</sub></td>
-<td align="center"><img src="assets/tool-icons/autodesk-tile.svg" alt="Autodesk logo" width="48"><br><sub>FlexSim</sub></td>
-<td align="center"><img src="assets/tool-icons/ansys-tile.svg" alt="ANSYS logo" width="48"><br><sub>ANSYS</sub></td>
-</tr>
-</table>
+<p><img src="assets/technology/engineering-tools.svg" alt="AutoCAD, Solid Edge, SOLIDWORKS, Autodesk Fusion, FlexSim and ANSYS" width="544"></p>
 
 **AI tools**
 
-<table>
-<tr>
-<td align="center"><img src="assets/tool-icons/openai-tile.svg" alt="OpenAI logo" width="48"><br><sub>ChatGPT</sub></td>
-<td align="center"><img src="assets/tool-icons/openai-tile.svg" alt="OpenAI logo" width="48"><br><sub>Codex</sub></td>
-<td align="center"><img src="assets/tool-icons/claude-tile.svg" alt="Claude logo" width="48"><br><sub>Claude</sub></td>
-<td align="center"><img src="assets/tool-icons/googlegemini-tile.svg" alt="Gemini logo" width="48"><br><sub>Gemini</sub></td>
-<td align="center"><img src="assets/tool-icons/deepseek-tile.svg" alt="DeepSeek logo" width="48"><br><sub>DeepSeek</sub></td>
-<td align="center"><img src="assets/tool-icons/notebooklm-tile.svg" alt="NotebookLM logo" width="48"><br><sub>NotebookLM</sub></td>
-</tr>
-</table>
+<p><img src="assets/technology/ai-tools.svg" alt="ChatGPT, Codex, Claude, Gemini, DeepSeek and NotebookLM" width="544"></p>
 
 **Deployment**
 
-<table>
-<tr>
-<td align="center"><img src="assets/tool-icons/cloudflare-tile.svg" alt="Cloudflare logo" width="48"><br><sub>Cloudflare</sub></td>
-<td align="center"><img src="assets/tool-icons/render-tile.svg" alt="Render logo" width="48"><br><sub>Render</sub></td>
-</tr>
-</table>
+<p><img src="assets/technology/deployment-tools.svg" alt="Cloudflare and Render" width="204"></p>
 
 ### Selected work
