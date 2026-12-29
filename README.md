@@ -45,9 +45,3 @@ Single-page portfolio presenting my background, interests, and contact links.
 </tr>
 </table>
 
-### GitHub
-
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Bondx21&bg_color=0d1117&color=c9d1d9&line=7f8cff&point=c9d1d9&area=true&hide_border=true" alt="Contribution activity graph for Bondx21" width="100%"></p>
-
-<p align="center"><a href="https://github.com/Bondx21">GitHub</a> &nbsp;·&nbsp; <a href="https://Bondx21.github.io">Website</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/sudhanvasrisha21">LinkedIn</a> &nbsp;·&nbsp; <a href="https://youtube.com/@BondYJ21">YouTube</a></p>
-
